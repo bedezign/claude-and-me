@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bedezign",
+  "owner": {
+    "name": "B&E DeZign",
+    "email": "claude@8e.lv"
+  },
+  "metadata": {
+    "description": "B&E DeZign Claude Code plugins"
+  },
+  "plugins": [
+    {
+      "name": "codeatlas",
+      "source": {"source": "github", "repo": "bedezign/codeatlas"},
+      "description": "SQLite-backed codebase knowledge graph for Claude Code"
+    },
+    {
+      "name": "nephoscope",
+      "source": {"source": "github", "repo": "bedezign/nephoscope"},
+      "description": "Session recording, permission learning, and behavioural pattern extraction for Claude Code"
+    }
+  ]
+}
