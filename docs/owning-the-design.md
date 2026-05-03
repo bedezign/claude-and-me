@@ -12,7 +12,7 @@ With an off-the-shelf tool, that question is uncomfortable. You dig through sour
 
 With nephoscope, it was mechanical. The credential protection layer is plain YAML — one file, `credential_leaks.yaml`, one entry per pattern, clear semantics. Reading it against the article's list took minutes. The result: seven patterns already covered, nine missing, two categories (runtime output scanning, pre-commit hooks) explicitly outside the current architecture.
 
-Nine missing patterns. Nine lines of YAML to add them. And because nephoscope's mirror reconcile writes those patterns into the user's `settings.json` automatically, closing the gap in the YAML closes it at the enforcement layer too — both at once, no separate step.
+Nine missing patterns. Nine lines of YAML to add them. And because nephoscope's mirror reconcile writes those patterns into the user's `settings.json` automatically, closing the gap in the YAML closes it at the enforcement layer too — both at once, no separate step. That's what happened: the YAML now carries twenty-two patterns.
 
 That analysis was only possible because the design was transparent. Not transparent because it was well-documented, but because it was built to match the problem as understood, not as inherited from someone else's abstraction.
 
@@ -24,7 +24,7 @@ Most security tools for this category have opinions baked in — what counts as 
 
 None of that applied here. The gap was visible. The extension was cheap. The feedback loop was tight because the architecture was legible.
 
-The other half of the gap — runtime output scanning, pre-commit companion — is genuine architectural work. That was already on the roadmap. The audit didn't change the priority order; it confirmed it.
+The other half of the gap — runtime output scanning, pre-commit companion — was genuine architectural work, already on the roadmap. The audit didn't reshuffle priorities, but it accelerated the runtime piece: output scanning shipped within days as a PostToolUse hook that redacts credential patterns from tool output before the model sees them. Pre-commit companion is still outstanding.
 
 ---
 

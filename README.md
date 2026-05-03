@@ -18,7 +18,7 @@ The virtual me, combined with knowledge gathered from upstream repositories I de
 
 The philosophy is what keeps the whole thing coherent. Without it, I'd be maintaining someone else's opinions. With it, every new tool or rule either fits or it doesn't, and I know which without much deliberation.
 
-→ [What came out of it](docs/the-tools.md) · [What it looks like in practice](docs/the-harness.md)
+→ [What came out of it](docs/the-tools.md) · [What it looks like in practice](docs/the-harness.md) · [Build your own](docs/build-your-own.md)
 
 ---
 
@@ -47,6 +47,12 @@ Add the marketplace, then install what you need:
 **[claude-peers](https://github.com/bedezign/claude-peers)** — MCP server for multi-session coordination. Lets parallel Claude Code sessions on the same machine exchange messages, share summaries, and guard against concurrent destructive operations on shared state.
 
 **[cairn](https://github.com/bedezign/mcp-cairn)** — MCP server + CLI for structured note and task capture. SQLite-backed, peer-scoped (one collection per project); exposes add, list, search, and delete to Claude as MCP tools, with a `cairn-defer` CLI for scripts and pipeline hooks that don't go through MCP.
+
+---
+
+## Worked examples
+
+**[Owning the design](docs/owning-the-design.md)** — Auditing nephoscope against an external secrets-setup checklist; what owning the design changes about the work.
 
 ---
 
