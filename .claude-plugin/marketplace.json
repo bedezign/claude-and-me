@@ -16,8 +16,8 @@
     },
     {
       "name": "nephoscope",
-      "source": {"source": "github", "repo": "bedezign/nephoscope"},
-      "description": "Session recording, permission learning, and behavioural pattern extraction for Claude Code"
+      "source": {"source": "github", "repo": "bedezign/claude-nephoscope"},
+      "description": "Records tool calls, learns permission rules from approvals, surfaces behavioural patterns for review"
     }
   ]
 }

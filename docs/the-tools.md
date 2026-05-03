@@ -24,7 +24,7 @@ nephoscope is that loop. It records sessions, tracks permission decisions, and c
 
 **What it does:** Records tool calls, learns permission rules from approvals, surfaces behavioural patterns for review.
 
-→ [github.com/bedezign/nephoscope](https://github.com/bedezign/nephoscope)
+→ [github.com/bedezign/claude-nephoscope](https://github.com/bedezign/claude-nephoscope)
 
 ---
 

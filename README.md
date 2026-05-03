@@ -38,7 +38,7 @@ Add the marketplace, then install what you need:
 | Plugin | What it does | Install |
 |--------|-------------|---------|
 | [**codeatlas**](https://github.com/bedezign/codeatlas) | SQLite-backed codebase knowledge graph — incremental static analysis, AI narratives, and markdown maps | `/plugin install codeatlas@bedezign` |
-| [**nephoscope**](https://github.com/bedezign/nephoscope) | Records tool calls, learns permission rules from approvals, surfaces behavioural patterns for review | `/plugin install nephoscope@bedezign` |
+| [**nephoscope**](https://github.com/bedezign/claude-nephoscope) | Records tool calls, learns permission rules from approvals, surfaces behavioural patterns for review | `/plugin install nephoscope@bedezign` |
 
 ---
 
