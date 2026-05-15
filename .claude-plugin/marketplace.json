@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "codeatlas",
-      "source": {"source": "github", "repo": "bedezign/codeatlas"},
+      "source": {"source": "github", "repo": "bedezign/claude-codeatlas"},
       "description": "SQLite-backed codebase knowledge graph for Claude Code"
     },
     {
